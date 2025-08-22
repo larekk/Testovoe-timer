@@ -1,0 +1,12 @@
+.btn-remove {
+  padding: 10px 16px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  background: #eee;
+  cursor: pointer;
+  font-size: 16px;
+}
+.btn-remove:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
